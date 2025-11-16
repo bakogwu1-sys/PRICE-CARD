@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    #container{
+      display: flex;
+      margin: 10px;
+      gap: 2rem;
+      align-items: center;
+      height: 100vh;
+      justify-content: center;
+      
+    }
+
+    #price-container{
+      background-color: #f2f2f2; ;
+      width: 350px;
+      text-align: center;
+      padding: 20px;
+      border-radius: 20px;
+    }
+
+    ul{
+      list-style: none;
+      margin: 0px;
+      padding: 0px;
+      
+    }
+
+    .price{
+      margin: 0px;
+      padding: 0px;
+      font-size: bold;
+    }
+
+    .feature{
+      padding: 0px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      font-size: 24px;
+    }
+
+    #btn{
+      margin: 10px;
+      border-radius: 20px;
+      background-color:#ff6600;
+      color: white;
+      border: none;
+      padding: 5px;
+    }
+
+    .price li{
+      margin: 20px;
+    }
+
+    @media(max-width:1250px) {
+      #container{
+        flex-direction: column;
+        height: 100%;
+      }
+    }
+
+    
+
+    
+  </style>
+</head>
+<body>
+  <div id="container">
+    <div id="price-container">
+      <h3 class="feature">Basic</h3>
+      <h1 class="price">$11.99/month</h1>
+      <ul>
+        <li>✅10GB Storage</li>
+            <li>✅1 User</li>
+              <li>🚫Support</li>
+        <button id="btn" onclick="
+        alert('Added to cart')
+        ">Sign Up</button>
+      </ul>
+      
+    </div>
+    <div id="price-container">
+      <h3 class="feature">Standard</h3>
+      <h1 class="price">$19.99/month</h1>
+      <ul>
+        <li>✅50GB Storage</li>
+            <li>✅5 User</li>
+              <li>✅Phone & Emal Support</li>
+        <button id="btn" onclick="
+        alert('Added to cart')
+        
+        ">Sign Up</button>
+      </ul>
+    </div>
+    <div id="price-container">
+      <h3 class="feature">Premium</h3>
+      <h1 class="price">$49.99/month</h1>
+      <ul>
+        <li>✅100GB Storage</li>
+            <li>✅10 User</li>
+              <li>✅24/7 Support</li>
+        <button id="btn" onclick="
+        alert('Added to cart')
+        
+        ">Sign Up</button>
+      </ul>
+    </div>
+
+  </div>
+  <script>
+
+  </script>
+</body>
+</html>
